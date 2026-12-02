@@ -25,7 +25,23 @@ executable property-scraper
     main-is:          Main.hs
 
     -- Modules included in this executable, other than Main.
-    -- other-modules:
+    other-modules:
+        Cache.Cache
+        Cache.InMemory
+        Cache.Postgres
+        Crawler.Crawler
+        Crawler.Simple
+        DataLake.DataLake
+        DataLake.InMemory
+        DataLake.Postgres
+        Logger.FastLogger
+        Logger.Logger
+        Model
+        Model.PropertyListing
+        Model.Resource
+        Model.Serde
+        Scraper.PropertyBook
+        Scraper.Scraper
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
